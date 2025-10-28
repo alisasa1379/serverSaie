@@ -1,0 +1,95 @@
+{
+    "menu":[
+        {"id":1,"name":"فیلیمو","link":"#"},
+        {"id":2,"name":"فیلیموتور","link":"#"},
+        {"id":3,"name":"فیلیمومدرسه","link":"#"},
+        {"id":4,"name":"جستجو","link":"#"}
+    ],
+    "sub":[
+        {"id":1,"name":"خرید اشتراک","link":"#"}
+    ],
+    "login":[
+        {"id":2,"name":"ورود","link":"#"}
+    ],
+    "slider":[
+        {"id":1,"src":"./public/images/slider/slider1.webp","alt":"slider"},
+        {"id":2,"src":"./public/images/slider/slider2.webp","alt":"slider"},
+        {"id":3,"src":"./public/images/slider/slider3.webp","alt":"slider"},
+        {"id":4,"src":"./public/images/slider/slider4.webp","alt":"slider"},
+        {"id":5,"src":"./public/images/slider/slider5.webp","alt":"slider"},
+        {"id":6,"src":"./public/images/slider/slider6.webp","alt":"slider"},
+        {"id":7,"src":"./public/images/slider/slider7.webp","alt":"slider"},
+        {"id":8,"src":"./public/images/slider/slider8.webp","alt":"slider"},
+        {"id":9,"src":"./public/images/slider/slider9.webp","alt":"slider"}
+    ],
+    "offer":[
+        {"id":1,"text":"90 هزار اپیزود فیلم و سریال برای تماشا داری"},
+        {"id":2,"text":"می تونی دانلود کنی بعد بدون اینترنت تماشا کنی"},
+        {"id":3,"text":"می تونی یک عضو، مخصوص تماشای کودک بسازی"}
+    ],
+    "sliderContent1":[
+        {"id":1,"text":"با فیلیمو بی وقفه فیلم ببین"}
+
+    ],
+    "sliderContent2":[
+        {"id":1,"text":"کنترل  همیشه دست توست!"}
+
+    ],
+    "buySubscription":[
+        {"id":1,"text":"خرید اشتراک و تماشا"}
+    ],
+    "discount":[
+        {"id":1,"text":"تخفیف ویژه برای کاربران جدید"}
+    ],
+    "mostPopularHeader":[
+        {"id":1,"text":"محبوب ترین های فیلیمو"}
+    ],
+    "mostPopularHeaderSelect":[
+        {"id":1,"text":"سریال"},
+        {"id":2,"text":"فیلم"}
+    ],
+    "serialsMostPopular":[
+        {"id":1,"src":"./public/images/mpstPopularSerial/serial1.webp" , "alt":"serial"},
+        {"id":2,"src":"./public/images/mpstPopularSerial/serial2.webp" , "alt":"serial"},
+        {"id":3,"src":"./public/images/mpstPopularSerial/serial3.webp" , "alt":"serial"},
+        {"id":4,"src":"./public/images/mpstPopularSerial/serial4.webp" , "alt":"serial"},
+        {"id":5,"src":"./public/images/mpstPopularSerial/serial5.webp" , "alt":"serial"},
+        {"id":6,"src":"./public/images/mpstPopularSerial/serial6.webp" , "alt":"serial"}
+    ],
+    "filmsMostPopular":[
+        {"id":1,"src":"./public/images/mpstPopularfilm/film1.webp" , "alt":"film"},
+        {"id":2,"src":"./public/images/mpstPopularfilm/film2.webp" , "alt":"film"},
+        {"id":3,"src":"./public/images/mpstPopularfilm/film3.webp" , "alt":"film"}
+    ],
+    "serials":[
+        {"id":1,"title":"اسکار","director":"مهران مدیری",
+        "type1":"ریلیتی شو",
+        "type2":"گیم شو",
+        "description":"این تست تست تست تست تست تست",
+         "img":"../../../public/images/serialDetail/oscar.webp", "alt":"serial" , "icon":"./public/images/serialDetail/oscaricon.webp"}
+
+         
+    ],
+    "swiperserial1":[
+        {"id":1,"src":"./public/images/serialDetail/slider/serial1/slider1.webp","title":"فصل 1 قسمت 1"},
+        {"id":2,"src":"./public/images/serialDetail/slider/serial1/slider2.webp","title":"فصل 1 قسمت 2"},
+        {"id":3,"src":"./public/images/serialDetail/slider/serial1/slider3.webp","title":"فصل 1 قسمت 3"},
+        {"id":4,"src":"./public/images/serialDetail/slider/serial1/slider4.webp","title":"فصل 1 قسمت 4"}
+    ],
+    "watch":[
+        {"id":1,"src":"./public/images/watch/deviceYaghi.webp","title":"تماشای فیلیمو با همه دستگاه ها","description":"می توانید فیلیمو را به صورت هم زمان روی 3 دستگاه مختلف مثل موبایل، تبلت، لپ تاپ، تلویزیون و ... تماشا کنید."}
+    ],
+    "devices":[
+        {"id":1,"icon":"./public/images/watch/laptop.webp","title":"کامپیوتر و لپ تاپ","detail":"windows PC - MacOS - Chorom OS"},
+        {"id":2,"icon":"./public/images/watch/mobile.webp","title":"موبایل و تبلت","detail":"Android Phone & Tablets - Iphone and Ipad - Amazon Fire Tablets"},
+        {"id":3,"icon":"./public/images/watch/game.webp","title":"کنسول های بازی (Browser)","detail":"Xbox Series S - Xbox Seris X - PS5 - PS4"}
+    ],
+    "learn":[
+        {"id":1,"src":"./public/images/learn/TVBG.webp","title":"چطور با تلویزیون، فیلیمو تماشا کنم؟","description":"ما برای راحتی شما و تماشای فیلیمو روی تلویزیون های مختلف 6 روش را فراهم کردیم. هر کدام از این 6 روش یک ویدیو آموزشی دارند که می توانید از لینک زیر، آن ها را تماشا کنید و روشی که با تلویزیون شما سازگار است را انتخاب کنید.","btn":"ویدیوهای آموزشی تماشا با تلویزیون >"}
+    ],
+    "learnDevices":[
+        {"id":1,"icon":"./public/images/learn/TV.webp"},
+        {"id":2,"icon":"./public/images/learn/androidTV.webp"}
+    ]
+
+}
